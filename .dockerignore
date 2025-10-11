@@ -1,0 +1,15 @@
+node_modules
+build
+dist
+.git
+.gitignore
+.env*
+*.log
+.vscode
+.DS_Store
+Thumbs.db
+tmp/
+.cache/
+coverage/
+reports/
+.idea/
